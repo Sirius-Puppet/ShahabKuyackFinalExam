@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'job_journal_screen.dart';
 import 'job_search_screen.dart';
 import 'sound_screen.dart';
+import 'main.dart';
 
 class MainNavigationScreen extends StatefulWidget {
     const MainNavigationScreen({super.key});
