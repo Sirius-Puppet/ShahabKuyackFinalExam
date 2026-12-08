@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "322168001976",
+    "project_id": "finalprojectjobsearch",
+    "storage_bucket": "finalprojectjobsearch.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322168001976:android:a6a0265ff480fd9b152b4d",
+        "android_client_info": {
+          "package_name": "com.example.final_exam_project_shahabk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVqVKJNHWvmSMuZedjO9dLn7zRdknQ_Dw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
