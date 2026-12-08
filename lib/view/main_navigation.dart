@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'job_journal_screen.dart';
 import 'job_search_screen.dart';
 import 'sound_screen.dart';
-import 'main.dart';
+import '../main.dart';
+import 'profile_sreen.dart';
 
 class MainNavigationScreen extends StatefulWidget {
     const MainNavigationScreen({super.key});
@@ -17,6 +18,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
         const JobSearchScreen(),
         const JobJournalScreen(),
         const SoundScreen(),
+        ProfileScreen(),
     ];
 
     void _onItemTapped(int index) {
@@ -46,6 +48,10 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
                     BottomNavigationBarItem(
                         icon: Icon(Icons.volume_up_outlined),
                         label: 'Sound',
+                    ),
+                    BottomNavigationBarItem(
+                        icon: Icon(Icons.person_outlined),
+                        label: 'Profile',
                     ),
                 ],
             ),
