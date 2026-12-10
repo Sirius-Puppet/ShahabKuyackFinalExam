@@ -4,6 +4,7 @@ import 'job_search_screen.dart';
 import 'sound_screen.dart';
 import '../main.dart';
 import 'profile_sreen.dart';
+import 'package:audioplayers/audioplayers.dart';
 
 class MainNavigationScreen extends StatefulWidget {
     const MainNavigationScreen({super.key});

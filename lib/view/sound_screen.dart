@@ -51,11 +51,41 @@ class _audioState extends State<audio> {
           children: <Widget>[
             ElevatedButton(
               onPressed: _playAudio,
-              child: const Text('Play Audio'),
+              child: const Text(
+                'Play Audio',
+                style: TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.blue,
+                ),
+                textAlign: TextAlign.center,
+                ),
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.purple,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  padding: EdgeInsets.all(8),
+                )
             ),
             ElevatedButton(
               onPressed: _stopAudio,
-              child: const Text('Stop Audio'),
+              child: const Text(
+                'Stop Audio',
+                style: TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.blue,
+                ),
+                textAlign: TextAlign.center,
+                ),
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.purple,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  padding: EdgeInsets.all(8),
+                )
             ),
           ]
         )
