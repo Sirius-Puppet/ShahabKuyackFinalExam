@@ -20,15 +20,17 @@ class JobJournalModel {
     if (userId == null) return [];
 
     final snapshot = await _firestore.collection('journals').where('userId', isEqualTo: userId).get();
+    final List<JobJournalModel> jobJournals2 = [];
 
-    return snapshot.docs.map((doc) {
+    for (var doc in snapshot.docs) {
       final data = doc.data();
-      return JobJournalModel(
+      jobJournals2.add(JobJournalModel(
         jobTitle: data['jobTitle'],
         jobDescription: data['jobDescription'],
         jobExperience: data['jobExperience'],
-      );
-    }).toList();
+      ));
+    }
+    return jobJournals2;
   }
 
   static Future<void> addJobJournal(String jobTitle, String jobDescription, String jobExperience) async {
@@ -39,6 +41,7 @@ class JobJournalModel {
       'jobTitle': jobTitle,
       'jobDescription': jobDescription,
       'jobExperience': jobExperience,
+      'userId': userId,
     });
   }
 }

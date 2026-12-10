@@ -13,4 +13,6 @@ class JobJournalPresenter {
     await JobJournalModel.addJobJournal(jobTitle, jobDescription, jobExperience);
     _jobJournals.add(JobJournalModel(jobTitle: jobTitle, jobDescription: jobDescription, jobExperience: jobExperience));
   }
+
+
 }

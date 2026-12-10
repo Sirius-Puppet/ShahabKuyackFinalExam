@@ -59,6 +59,7 @@ class _JobJournalScreenState extends State<JobJournalScreen> {
               onPressed: () async {
                 if (title.trim().isNotEmpty) {
                   await _presenter.addJobJournal(title.trim(), description.trim(), experience.trim());
+                
                   setState(() {});
                   Navigator.pop(context);
                 }
@@ -76,20 +77,20 @@ class _JobJournalScreenState extends State<JobJournalScreen> {
     final jobJournals = _presenter.jobJournals;
 
     return Scaffold(
-      appBar: AppBar(title: const Text ('Journals')),
-      body: _isLoading ? const Center(child: CircularProgressIndicator()) : ListView.builder(
+      appBar: AppBar(title: const Text('Journals')),
+      body: ListView.builder(
         itemCount: jobJournals.length,
         itemBuilder: (context, index) {
           final jobJournal = jobJournals[index];
           return ListTile(
             title: Text(jobJournal.jobTitle),
             subtitle: Text(jobJournal.jobDescription),
-            onTap: () async {
-              await _presenter.loadJobJournals();
-              setState(() {});
-            }
-          );;
+          );
         }
+      ),
+      floatingActionButton: FloatingActionButton(
+        onPressed: _showAddJobJournalDialog,
+        child: const Icon(Icons.add),
       )
     );
   }
