@@ -36,7 +36,6 @@ class JobJournalModel {
     if (userId == null) return;
   
     await _firestore.collection('journals').add({
-      'userId': userId,
       'jobTitle': jobTitle,
       'jobDescription': jobDescription,
       'jobExperience': jobExperience,

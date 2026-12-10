@@ -83,10 +83,14 @@ class _JobJournalScreenState extends State<JobJournalScreen> {
           final jobJournal = jobJournals[index];
           return ListTile(
             title: Text(jobJournal.jobTitle),
-            subtitle: Text(jobJournal.jobDescription)
-          );
+            subtitle: Text(jobJournal.jobDescription),
+            onTap: () async {
+              await _presenter.loadJobJournals();
+              setState(() {});
+            }
+          );;
         }
-      ),
+      )
     );
   }
 
